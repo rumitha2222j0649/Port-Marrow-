@@ -1,0 +1,8 @@
+{
+  "name": "Port Marrow — Mini Animated Series Pilot",
+  "description": "Interactive pilot episode, animatic player, storyboards, character sheets, and series bible for the original 2D animated mini-series Port Marrow.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
